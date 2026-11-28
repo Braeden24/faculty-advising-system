@@ -127,38 +127,32 @@ Timestamps can also be added automatically
 
 ## What I Learned
 
-This project helped me strengthen my understanding of front-end web development and JavaScript-driven user interfaces.
+This project was my first experience with full-stack web development, Database integration and working along side a client
 
-### Responsive Web Design
+### Full Stack Development
 
-I gained more experience creating layouts that adapt to different screen sizes. In particular, I worked with Flexbox, responsive sizing, media queries, and retractable sidebars.
+This was my first look at full stack development, I gained a great foundation on what Node.js is capable off and how the
+front end and back end interact
 
-### JavaScript and DOM Manipulation
+### Database Intergration
 
-This project gave me more experience using JavaScript to dynamically create and update page content rather than hard-coding every photograph into the HTML.
-I also worked with event listeners and DOM manipulation to create interactive features such as filtering, searching, cart updates, and checkout functionality.
+I learned how to securely connect websites to databases, and how to structure the database to best work with websites,
+such as using the login screen to also log into the database
 
-### Building an E-Commerce Interface
+### Working along side clients
 
-The project helped me understand how different parts of an e-commerce experience work together. I built a workflow that allows a user to browse products, select options, add items to a cart, review an order, and complete a simulated checkout.
-
-### Local Storage
-
-I learned how browser localStorage can be used to preserve application data between pages. This allowed the shopping cart to remain available when navigating from the gallery to the checkout page.
+This was the first project where I was working directly along side a client, giving me a new perspective building sites
 
 ### User Experience
 
-I spent significant time refining the layout and interaction of the site, including retractable sidebars, search and filtering, larger photography cards, cart controls, and responsive layouts.
-This helped me better understand how functionality and visual design need to work together to create a usable interface.
+I spent significant time refining the layout and interaction of the site, making sure to cover client wants and needs, and 
+ask questions to both help the client narrow down their needs, and help us get a better understanding of what their looking for
 
 ## Future Improvements
-- Connecting the site to a backend database
-- Adding user accounts
-- Adding photographer accounts and photo uploads
-- Expanding the photography catalog
-- Adding more advanced filtering options
-- Improving accessibility
-- Adding additional responsive design refinements
+- Also students to log in and view their schedule through the site
+- Create an easier way for administration to add new users, instead of manually adding them to the database
+- Add a way to bulk add and remove students
+- an easier way to update and change classes
 
 ## Author
 Braeden Carlson
