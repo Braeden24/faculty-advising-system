@@ -45,72 +45,85 @@ JavaScript is used to provide the site its interactive funtionallity, inculiding
 MySQL was used to provide a database for student information, prioritizing security
 so that each students information stays between the adviser and themselves
 
-MySQl wa also used for class data, while security wasn't as big of a focus, the database
+MySQl was also used for class data, while security wasn't as big of a focus, the database
 still provides and organized environment to keep the many class options
 
 ## Project Structure
 photography-marketplace/
 │
-├── assets/
-│   ├── animals/
-│   ├── plants/
-│   ├── landscapes/
+├── api/
+│   ├── database/
+|     └── db.js
+│   └── server.js
 │
-├── css/
-│   ├── gallery.css
-│   └── checkout.css
+├── html/
+│   ├── index.html
+│   ├── login.html
+│   ├── login_script.css
+│   ├── script.js
+│   └── styles.css
 │
-├── js/
-│   ├── gallery.js
-│   ├── photos.js
-│   └── checkout.js
-│
-├── gallery.html
-├── checkout.html
 └── README.md
 
 ## How It Works
-### Gallery
+### Login
 
-The main gallery displays photos dynamically using an array of photo objects stored in photos.js.
+The login screen provides a secure way to keep faculty as the only users to access the students information,
+If the index page is brought up without going through the login page, no information will be loaded.
 
-Each photo contains information such as:
-- Photo ID
-- Title
-- Photographer
-- Category
-- Image path
+This was achieved by only allowing users through who are also users saved into the database itself
 
-The gallery can be searched and filtered without requiring a page reload.
+### Student Table
 
-### Shopping Cart
+The student table is used as a secure place to save student infomration,
+the table includes:
+- Student Name
+- Student ID
+- Area of Emphasis
+- Date Started
+- Schedule
+- Notes
 
-Users can add photographs directly from the gallery.
+### Class Table
 
-Each cart item includes:
-- Photograph
-- Photographer
-- Selected print size
-- Price
+The class table is used to provide a space to keep classes organized and accessable,
+the table includes:
+- Class Name
+- Class ID
+- Class Type (Gen ED or Core)
+- Credits Worth
 
-The cart automatically updates its item count and total when photographs are added, removed, or resized.
-The cart is stored using browser localStorage, allowing the selected photographs to remain available when the user moves from the gallery to checkout.
+### Student Information Form
 
-### Checkout
+The student infomation from provides a simple UI to display student information that can be understood by the user and student alike,
+the form includes
+- Students Name
+- Students ID
+- Core and Gen ED credits earned
+- Area of Emphassis
+- Started Date
 
-The checkout page displays the user's selected photographs and order total before collecting basic customer information.
-The checkout is intentionally simulated for demonstration purposes. No real payment processing, payment API, or financial transaction is performed.
-After submitting the form, the site generates a demonstration order number and displays an order confirmation.
+Credits are calculated automatically according to completion status of the class
 
-### Design
+### Advising Table
 
-The visual design is inspired by nature photography and uses a muted, natural color palette to keep the photographs as the primary focus.
+The advising table provides a way for faculty to work with their student to create and edit their schedule,
+the table includes
+- Class Name
+- Class ID
+- Credits Worth
+- Completion Status
 
-Typography uses:
-- Cormorant Garamond for headings
-- Lato for body text and interface elements
+The table is organized by semester, and more semesters can be added if more than 4 are needed
 
-The layout is designed to remain usable across desktop, tablet, and mobile screen sizes.
+### Notepad
+
+The notepad can be opened by clicking notes along the top header.
+The notepad provides a way for faculty to write down anything regarding the student their advising,
+the note is save to that students information, and can be reffered to in future sessions.
+Timestamps can also be added automatically
+
+### 
 
 ## What I Learned
 
