@@ -9,13 +9,13 @@ Filename: server.js
 const express = require("express");
 const cors = require("cors");
 const db = require("./database/db.js");
-const bcrypt = require("bcrypt");
 const session = require("express-session");
 
 const app = express();
 app.use(cors());
 app.use(express.json());
-app.use(express.static("public"));
+const path = require("path");
+app.use(express.static(path.join(__dirname, "../html")));
 
 // Test database connection
 db.getConnection((err, connection) => {
