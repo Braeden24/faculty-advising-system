@@ -98,12 +98,6 @@ From the project root:
 npm install express cors mysql2 express-session
 ```
 
-`package.json` currently only lists `express`, so the other packages must be installed (or added to
-`package.json`) before the server will start.
-
-> `server.js` also has `require("bcrypt")`, but bcrypt is not actually used (logins are checked with SHA-256).
-> Either delete that line, or run `npm install bcrypt`. Otherwise the server crashes on startup.
-
 ### 3. Set up the database
 The `database/` folder contains everything needed to build the database. From the project root:
 
@@ -117,7 +111,7 @@ mysql -u root -p advisingdb < database/seed.sql
 
 Both files are safe to re-run. The `adviser` password in `schema.sql` matches `api/database/db.js`; if you change one, change the other.
 
-All student, class and login data in this project is fictional demo data.
+All student, class and login data in this project is demo data.
 
 ### 4. Log in with the demo account
 After seeding, sign in with **username `demo`** and **password `demo1234`**.
@@ -127,21 +121,6 @@ To add another faculty login, passwords are stored as a SHA-256 hex hash:
 ```sql
 INSERT INTO users (username, password_hash)
 VALUES ('jsmith', SHA2('ChooseAPassword', 256));
-```
-
-### 5. Serve the front end
-`server.js` serves static files from a folder named `public`, but the pages live in `html/`.
-Change this line in `api/server.js`:
-
-```js
-app.use(express.static("public"));
-```
-
-to:
-
-```js
-const path = require("path");
-app.use(express.static(path.join(__dirname, "../html")));
 ```
 
 ### 6. Start the server
@@ -155,7 +134,7 @@ You should see `Server running on port 3000` and `Connected to MySQL!`.
 If you see `Database connection failed`, check that MySQL is running and that the credentials in `db.js` are correct.
 
 ### 7. Open the site
-Go to **http://localhost:3000/login.html** and sign in with the user you created.
+Go to **http://localhost:3000/login.html** and sign in with **username `demo`** and **password `demo1234`** or with the user you created .
 
 ### Troubleshooting
 - **`Cannot find module '...'`**: a dependency is missing; re-run step 2.
